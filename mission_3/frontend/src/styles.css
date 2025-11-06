@@ -1,0 +1,45 @@
+:root {
+    font-family: system-ui, Arial, sans-serif;
+  }
+  
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 16px;
+  }
+  
+  .controls {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  
+  select, input, button {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+  }
+  
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+  }
+  
+  .table th, .table td {
+    padding: 8px;
+    border: 1px solid #e5e5e5;
+    text-align: left;
+  }
+  
+  .pagination {
+    display: flex;
+    gap: 6px;
+    margin-top: 10px;
+  }
+  
+  .pagination button.active {
+    font-weight: 700;
+  }
+  
